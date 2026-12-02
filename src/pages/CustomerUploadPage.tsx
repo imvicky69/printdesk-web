@@ -7,7 +7,6 @@ import {
   Loader2,
   Minus,
   Plus,
-  Printer,
   Send,
   ShieldCheck,
   Trash2,
@@ -223,8 +222,12 @@ export function CustomerUploadPage() {
     return (
       <div className="min-h-screen bg-slate-50 flex items-center justify-center p-6">
         <div className="max-w-md w-full bg-white border border-slate-200 rounded-2xl p-6 text-center">
-          <div className="mx-auto h-11 w-11 rounded-full bg-slate-100 flex items-center justify-center mb-3">
-            <Printer className="h-5 w-5 text-slate-500" />
+          <div className="mx-auto h-12 w-12 rounded-xl bg-white border border-slate-200 p-1.5 flex items-center justify-center mb-3">
+            <img
+              src="/logo-mark.png"
+              alt="PrintDesk"
+              className="h-full w-full object-contain"
+            />
           </div>
           <h1 className="text-lg font-semibold text-slate-900">Shop Link Unavailable</h1>
           <p className="mt-1.5 text-sm text-slate-500">
@@ -274,8 +277,12 @@ export function CustomerUploadPage() {
       <div className="bg-white border-b border-slate-200">
         <div className="max-w-xl mx-auto px-4 py-4 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="h-10 w-10 rounded-xl bg-blue-600 flex items-center justify-center shrink-0">
-              <Printer className="h-5 w-5 text-white" />
+            <div className="h-10 w-10 rounded-xl bg-white border border-slate-200 p-1 flex items-center justify-center shrink-0">
+              <img
+                src="/logo-mark.png"
+                alt="PrintDesk"
+                className="h-full w-full object-contain"
+              />
             </div>
             <div className="min-w-0">
               <h1 className="text-base font-semibold text-slate-900 truncate">

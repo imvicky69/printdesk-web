@@ -7,7 +7,7 @@ import {
   signInWithPopup,
 } from "firebase/auth"
 import { auth, googleProvider } from "@/lib/firebase"
-import { CheckCircle2, Mail, Lock, Printer, QrCode, ShieldCheck } from "lucide-react"
+import { CheckCircle2, Mail, Lock, QrCode, ShieldCheck } from "lucide-react"
 
 function GoogleIcon() {
   return (
@@ -97,8 +97,12 @@ export function LoginPage() {
         <div className="lg:col-span-5 bg-slate-900 text-white p-8 flex flex-col justify-between">
           <div>
             <div className="inline-flex items-center gap-2.5">
-              <div className="h-9 w-9 rounded-lg bg-blue-600 flex items-center justify-center">
-                <Printer className="h-5 w-5 text-white" />
+              <div className="h-10 w-10 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+                <img
+                  src="/logo-mark.png"
+                  alt="PrintDesk"
+                  className="h-full w-full object-contain"
+                />
               </div>
               <div>
                 <div className="font-semibold text-base leading-tight">PrintDesk</div>

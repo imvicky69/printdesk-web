@@ -8,7 +8,6 @@ import {
   ExternalLink,
   Loader2,
   LogOut,
-  Printer,
   RefreshCw,
   Save,
   Sparkles,
@@ -180,8 +179,12 @@ export function DashboardPage({ user }: DashboardPageProps) {
       <header className="bg-white border-b border-slate-200">
         <div className="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="h-9 w-9 rounded-lg bg-blue-600 flex items-center justify-center">
-              <Printer className="h-4 w-4 text-white" />
+            <div className="h-9 w-9 rounded-lg bg-white border border-slate-200 p-1 flex items-center justify-center shrink-0">
+              <img
+                src="/logo-mark.png"
+                alt="PrintDesk"
+                className="h-full w-full object-contain"
+              />
             </div>
             <div>
               <div className="text-sm font-semibold text-slate-900">PrintDesk by xweet</div>
